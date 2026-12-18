@@ -1,0 +1,129 @@
+PROPRIETARY SOFTWARE LICENSE AGREEMENT
+════════════════════════════════════════════════════════════════════
+
+────────────────────────────────────────────────────────────────────
+1. OWNERSHIP AND COPYRIGHT
+────────────────────────────────────────────────────────────────────
+
+All right, title and interest in and to the software "MeowNotes"
+(including, without limitation, source code, object code, executable
+files, installer, documentation, artwork, icons, design, algorithms
+and any derivative works) are and shall remain the exclusive property
+of the Developer matvey2222222222 acting as part of the MeowSoftware
+team (MeowSoftware Office).
+
+Copyright (c) 2026 matvey2222222222 / MeowSoftware.
+All rights reserved.
+
+The software is licensed, not sold. No title or ownership is
+transferred to you under this license.
+
+────────────────────────────────────────────────────────────────────
+2. PERMITTED USE
+────────────────────────────────────────────────────────────────────
+
+Subject to your strict compliance with this Agreement, you are
+granted a limited, personal, non-exclusive, non-transferable,
+non-sublicensable and revocable license to:
+
+  (a) install and use the compiled software for personal,
+      non-commercial purposes on devices owned or controlled by you;
+  (b) view the source code published in the official repository
+      https://github.com/matvey2222222222/MeowNotes-Desktop
+      solely for informational and evaluation purposes.
+
+All rights not expressly granted herein are reserved by the
+Developer and MeowSoftware.
+
+────────────────────────────────────────────────────────────────────
+3. RESTRICTIONS
+────────────────────────────────────────────────────────────────────
+
+You shall NOT, without prior written permission from the Developer
+matvey2222222222 or the MeowSoftware team:
+
+  (a) copy, reproduce, redistribute, publish, sublicense, rent,
+      lease, lend, sell or otherwise transfer the software or any
+      part thereof to any third party;
+  (b) modify, adapt, translate, patch, merge or create derivative
+      works based on the software or its source code;
+  (c) reverse engineer, decompile, disassemble or otherwise attempt
+      to derive the source code of the compiled binaries, except
+      to the extent expressly permitted by applicable law;
+  (d) use the software or any part thereof for commercial purposes,
+      including incorporation into commercial products or services;
+  (e) remove, alter, obscure or bypass any copyright, trademark,
+      proprietary notices, branding or license notices contained
+      in the software;
+  (f) publish, distribute or rebrand the software under any other
+      name, author or team;
+  (g) use the names "MeowNotes", "MeowSoftware", "MeowSoftware Office"
+      or the Developer's handle "matvey2222222222" in a way that
+      suggests endorsement or affiliation without permission.
+
+────────────────────────────────────────────────────────────────────
+4. THIRD-PARTY COMPONENTS
+────────────────────────────────────────────────────────────────────
+
+The software uses third-party libraries (including PyQt6, QtSvg,
+winotify, PyInstaller and Inno Setup). Such components remain
+governed by their respective licenses and copyright holders.
+This Agreement does not grant you any rights to those third-party
+components beyond what their own licenses permit.
+
+────────────────────────────────────────────────────────────────────
+5. NO WARRANTY
+────────────────────────────────────────────────────────────────────
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND
+NON-INFRINGEMENT.
+
+THE DEVELOPER AND MEOWSOFTWARE DO NOT WARRANT THAT THE SOFTWARE
+WILL BE ERROR-FREE, UNINTERRUPTED, SECURE, OR THAT REMINDERS AND
+NOTIFICATIONS WILL ALWAYS BE DELIVERED ON TIME OR AT ALL.
+
+────────────────────────────────────────────────────────────────────
+6. LIMITATION OF LIABILITY
+────────────────────────────────────────────────────────────────────
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT
+SHALL THE DEVELOPER matvey2222222222 OR THE MEOWSOFTWARE TEAM BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL
+OR PUNITIVE DAMAGES, INCLUDING LOSS OF DATA, LOSS OF PROFITS,
+BUSINESS INTERRUPTION OR MISSED REMINDERS, ARISING OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+────────────────────────────────────────────────────────────────────
+7. TERMINATION
+────────────────────────────────────────────────────────────────────
+
+This license is effective until terminated. It terminates
+automatically and without notice if you fail to comply with any
+term of this Agreement. Upon termination you must immediately stop
+using the software and destroy all copies in your possession.
+
+────────────────────────────────────────────────────────────────────
+8. GOVERNING LAW
+────────────────────────────────────────────────────────────────────
+
+This Agreement shall be governed by and construed in accordance
+with the laws of the Russian Federation, without regard to its
+conflict of law provisions. Any disputes shall be resolved in the
+competent courts at the Developer's place of residence.
+
+────────────────────────────────────────────────────────────────────
+9. CONTACT
+────────────────────────────────────────────────────────────────────
+
+Developer:  matvey2222222222
+Team:       MeowSoftware (MeowSoftware Office)
+Repository: https://github.com/matvey2222222222/MeowNotes-Desktop
+
+────────────────────────────────────────────────────────────────────
+
+© 2026 matvey2222222222 / MeowSoftware. All rights reserved.
+
+MeowNotes — часть экосистемы MeowSoftware Office.
